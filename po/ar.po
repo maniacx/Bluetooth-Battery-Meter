@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gnome-shell master\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-01 20:40-0600\n"
-"PO-Revision-Date: 2026-10-18 22:51+0000\n"
+"PO-Revision-Date: 2026-12-06 09:34+0000\n"
 "Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Arabic <https://hosted.weblate.org/projects/budslink/"
 "bluetooth-battery-meter/ar/>\n"
@@ -46,7 +46,7 @@ msgstr "عرض القائمة الفرعية"
 #: lib/widgets/bluetoothPopupMenu.js:82
 #: lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Disconnect"
-msgstr "فصل"
+msgstr "قطع الاتصال"
 
 #: lib/widgets/bluetoothGnomePopupMenu.js:57
 #: lib/widgets/bluetoothPopupMenu.js:82
@@ -103,7 +103,7 @@ msgstr "أيقونة"
 #: preferences/device.js:68 preferences/upowerDevices.js:51
 #: preferences/gattBas.js:46 preferences/gattBas.js:51
 msgid "Select Icon"
-msgstr "اختر الايقونة"
+msgstr "اختيار الأيقونة"
 
 #: preferences/device.js:69 preferences/upowerDevices.js:52
 msgid "Select the icon used for the indicator and quick menu"
@@ -484,7 +484,7 @@ msgstr ""
 
 #: ui/device.ui:5
 msgid "Device"
-msgstr ""
+msgstr "الجهاز"
 
 #: ui/device.ui:13
 msgid "No Bluetooth device paired!"
@@ -692,7 +692,7 @@ msgstr ""
 
 #: ui/indicator.ui:114
 msgid "Off"
-msgstr "مغلق"
+msgstr "غير مفعّل"
 
 #: ui/indicator.ui:115
 msgid "System Tray"
@@ -704,7 +704,7 @@ msgstr ""
 
 #: ui/budslinkCompanion.ui:5 ui/budslinkCompanion.ui:9
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "رفيق BudsLink"
 
 #: ui/budslinkCompanion.ui:16
 msgid "Enable BudsLink integration"
