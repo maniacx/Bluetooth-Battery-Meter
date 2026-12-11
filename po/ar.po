@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gnome-shell master\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-01 20:40-0600\n"
-"PO-Revision-Date: 2026-12-06 09:34+0000\n"
+"PO-Revision-Date: 2026-12-11 21:51+0000\n"
 "Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Arabic <https://hosted.weblate.org/projects/budslink/"
 "bluetooth-battery-meter/ar/>\n"
@@ -25,7 +25,7 @@ msgstr ""
 #: lib/panelButtonSingleDevice.js:15 lib/panelButtonSingleDevice.js:26
 #: lib/panelButtonMultiDevice.js:13 lib/panelButtonMultiDevice.js:20
 msgid "Bluetooth Battery Meter"
-msgstr "مؤشر بطارية البلوتوث"
+msgstr "مقياس بطارية البلوتوث"
 
 #: lib/bluetoothToggle.js:541
 #, javascript-format

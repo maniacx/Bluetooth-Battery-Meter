@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: bluetooth-battery-meter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-01 20:40-0600\n"
-"PO-Revision-Date: 2026-09-23 20:48+0000\n"
+"PO-Revision-Date: 2026-12-11 21:51+0000\n"
 "Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "budslink/bluetooth-battery-meter/pt_BR/>\n"
@@ -22,7 +22,7 @@ msgstr ""
 #: lib/panelButtonSingleDevice.js:15 lib/panelButtonSingleDevice.js:26
 #: lib/panelButtonMultiDevice.js:13 lib/panelButtonMultiDevice.js:20
 msgid "Bluetooth Battery Meter"
-msgstr "Bluetooth Battery Meter"
+msgstr "Medidor de Bateria Bluetooth"
 
 #: lib/bluetoothToggle.js:541
 #, javascript-format
@@ -116,7 +116,7 @@ msgstr ""
 
 #: preferences/device.js:80
 msgid "Open the BudsLink app to change the icon"
-msgstr ""
+msgstr "Abrir o BudsLink para trocar o ícone"
 
 #: preferences/device.js:141 ui/quickSettings.ui:5
 msgid "Quick Menu"
@@ -188,10 +188,13 @@ msgid ""
 "and access advanced controls such as noise control, equalizer, and gestures, "
 "when supported by the device"
 msgstr ""
+"Instale o BudsLink do Flathub para monitorar novéis de bateria de múltiplos "
+"dispositivos e acessar controles avançados como controlador de ruído, "
+"equalizador, e gestões quando suportado pelo dispositivo"
 
 #: preferences/budslinkCompanion.js:54
 msgid "Currently supported earbuds and headbands are:"
-msgstr ""
+msgstr "Os fones de ouvidos e headphones compatíveis no momento são:"
 
 #: preferences/budslinkCompanion.js:57
 msgid "AirPods"
@@ -231,19 +234,19 @@ msgstr ""
 
 #: preferences/budslinkCompanion.js:72
 msgid "Update Extension"
-msgstr ""
+msgstr "Atualizar Extensão"
 
 #: preferences/budslinkCompanion.js:74
 msgid "Update BudsLink"
-msgstr ""
+msgstr "Atualizar o BudsLink"
 
 #: preferences/budslinkCompanion.js:76
 msgid "Not Installed"
-msgstr ""
+msgstr "Não instalado"
 
 #: preferences/budslinkCompanion.js:80
 msgid "Refresh"
-msgstr ""
+msgstr "Recarregar"
 
 #: preferences/batteryWidgetSettings.js:17
 #, javascript-format
@@ -549,7 +552,7 @@ msgstr ""
 
 #: ui/quickSettings.ui:21
 msgid "Add battery information and device controls to the menu"
-msgstr ""
+msgstr "Adicionar informações de bateria e controles do dispositivo no menu"
 
 #: ui/quickSettings.ui:26
 msgid "Enable popup submenu widget mode"
@@ -743,7 +746,7 @@ msgstr ""
 
 #: ui/budslinkCompanion.ui:16
 msgid "Enable BudsLink integration"
-msgstr ""
+msgstr "Ativar integração BudsLink"
 
 #: ui/budslinkCompanion.ui:17
 msgid ""
@@ -761,19 +764,19 @@ msgstr ""
 
 #: ui/budslinkCompanion.ui:31
 msgid "Installation Status"
-msgstr ""
+msgstr "Status da Instalação"
 
 #: ui/budslinkCompanion.ui:40
 msgid "BudsLink Installation Status"
-msgstr ""
+msgstr "Status da Instalação do BudsLink"
 
 #: ui/budslinkCompanion.ui:49
 msgid "BudsLink on Flathub"
-msgstr ""
+msgstr "BudsLink no Flathub"
 
 #: ui/budslinkCompanion.ui:61
 msgid "BudsLink Documentation"
-msgstr ""
+msgstr "Documentação do BudsLink"
 
 #: ui/gattBas.ui:16
 msgid "Experimental"
@@ -798,15 +801,3 @@ msgstr ""
 #: ui/gattBas.ui:33
 msgid "No compatible device paired!"
 msgstr "Não há dispositivos compatíveis pareados!"
-
-#~ msgid "Reported from enhanced device service"
-#~ msgstr "Reportado pelo serviço de dispositivo aprimorado"
-
-#~ msgid "This is an enhanced device"
-#~ msgstr "Este é um dispositivo aprimorado"
-
-#~ msgid ""
-#~ "Icon selection if available are in Enhanced device per device settings"
-#~ msgstr ""
-#~ "A seleção de ícones, quando disponível, está nas configurações "
-#~ "aprimoradas do dispositivo"
