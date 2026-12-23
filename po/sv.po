@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: bluetooth-battery-meter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-01 20:40-0600\n"
-"PO-Revision-Date: 2026-10-25 01:07+0000\n"
+"PO-Revision-Date: 2026-12-22 05:51+0000\n"
 "Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/budslink/"
 "bluetooth-battery-meter/sv/>\n"
@@ -83,11 +83,11 @@ msgstr "Inte tillgänglig"
 
 #: preferences/device.js:55
 msgid "Reported from Battery Service (BAS)"
-msgstr ""
+msgstr "Rapporterat från batteritjänst (BAS)"
 
 #: preferences/device.js:57
 msgid "Reported from BudsLink app"
-msgstr ""
+msgstr "Rapporterat från BudsLink app"
 
 #: preferences/device.js:64 preferences/upowerDevices.js:47
 msgid "Icon"
@@ -104,19 +104,19 @@ msgstr "Välj ikonen som används för indikatorn och snabbmenyn"
 
 #: preferences/device.js:76
 msgid "Icon can be configured in Battery Service (BAS) Settings"
-msgstr ""
+msgstr "Ikonen kan konfigureras i inställningarna för battertjänst (BAS)"
 
 #: preferences/device.js:77
 msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr ""
+msgstr "Gå till batteritjänst (BAS) för att ändra ikonen"
 
 #: preferences/device.js:79
 msgid "Icon can be configured in the BudsLink app"
-msgstr ""
+msgstr "Ikonen kan konfigureras i BudsLink-appen"
 
 #: preferences/device.js:80
 msgid "Open the BudsLink app to change the icon"
-msgstr ""
+msgstr "Öppna BudsLink-appen för att ändra ikonen"
 
 #: preferences/device.js:141 ui/quickSettings.ui:5
 msgid "Quick Menu"
